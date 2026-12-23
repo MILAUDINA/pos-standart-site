@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.log
+
+# Полноразмерные чертежи >2 МБ — в репозитории только превью; полные файлы остаются локально / на продакшене
+/assets/portfolio/industrial-aboveground-20261105.webp
+/assets/portfolio/residential-aboveground-20261105.webp
+/assets/portfolio/residential-networks-20261105.webp
+/assets/portfolio/residential-preparation-20261105.webp
+/assets/portfolio/residential-underground-20261105.webp

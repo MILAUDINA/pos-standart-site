@@ -1,0 +1,9 @@
+{
+  "name": "pos-standart-site",
+  "private": true,
+  "description": "Сайт ПОС-Стандарт — статическая вёрстка с 3D-визуалом",
+  "scripts": {
+    "serve": "npx --yes serve -l 4173",
+    "audit:html": "python3 scripts/check-html.py"
+  }
+}
