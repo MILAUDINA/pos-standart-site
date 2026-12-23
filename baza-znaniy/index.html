@@ -28,7 +28,7 @@
 <script>
 (function(){var p="/pos-standart-site/";if(location.hostname.slice(-10)!=="github.io"||location.pathname.slice(0,p.length)!==p)return;
 function f(){document.querySelectorAll('link[href^="/"],script[src^="/"],img[src^="/"]').forEach(function(el){var a=el.hasAttribute("src")?"src":"href",v=el.getAttribute(a);if(v&&v[0]==="/"&&v[1]!=="/")el.setAttribute(a,p+v.slice(1));});}
-document.readyState==="loading"?document.addEventListener("DOMContentLoaded",f):f();})();
+f();document.addEventListener("DOMContentLoaded",f);})();
 </script>
 </head><body class="inner-page" data-service="">
 <!-- Yandex.Metrika counter -->
